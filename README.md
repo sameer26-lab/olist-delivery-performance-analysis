@@ -8,6 +8,18 @@ The study examines delivery timelines, on-time delivery performance, geographica
 
 The main purpose is to identify delivery patterns and understand how geographical distance is associated with delivery efficiency.
 
+## Dataset Source and Description
+
+This project uses the **Brazilian E-Commerce Public Dataset by Olist**, obtained from Kaggle.
+
+The dataset contains anonymized historical e-commerce records covering approximately 100,000 orders placed between 2016 and 2018.
+
+It consists of nine CSV files covering orders, customers, order items, payments, reviews, products, sellers, geographical locations, and product category translations.
+
+**Original Dataset Source:** [Download the Olist Brazilian E-Commerce Dataset from Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+For a detailed description of all nine CSV files and their use in this project, refer to the [Dataset Documentation](Dataset/README.md).
+
 ## Project Objectives
 
 - Analyse overall e-commerce delivery performance.
