@@ -87,3 +87,20 @@ BCA – Data Analytics
 ## Academic Project
 
 This project has been developed as part of the Bachelor of Computer Applications (BCA) major project.
+
+## Power BI Dashboard
+
+The interactive Power BI dashboard developed for this project is available below.
+
+**Dashboard File:** Olist_Delivery_Performance.pbix
+
+**Version:** 1.0
+
+**Download Dashboard:** [Download Olist Delivery Performance Dashboard](https://github.com/sameer26-lab/olist-delivery-performance-analysis/releases/tag/v1.0)
+
+The dashboard contains two analytical pages:
+
+1. Delivery Performance Overview
+2. Distance & Last-Mile Analysis
+
+The downloaded `.pbix` file can be opened using Microsoft Power BI Desktop.
